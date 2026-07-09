@@ -18,6 +18,9 @@ Replace `www.cbc.ca` with your worker URL:
 | Original | Embed |
 |---|---|
 | `https://www.cbc.ca/news/canada/toronto/article-9.7258589` | `https://cbc-embedder.<you>.workers.dev/news/canada/toronto/article-9.7258589` |
+| `https://www.cbc.ca/player/play/video/9.7259274` | `https://cbc-embedder.<you>.workers.dev/player/play/video/9.7259274` |
+
+News articles automatically pick up embedded video thumbnails. Player links use CBC's internal video metadata when available.
 
 After deploying, your worker URL will look like `https://cbc-embedder.<subdomain>.workers.dev`.
 
@@ -44,6 +47,7 @@ Then test a crawler request:
 
 ```bash
 curl -A "Discordbot/2.0" http://localhost:8787/news/canada/toronto/economic-impact-toronto-fifa-9.7258589
+curl -A "Discordbot/2.0" http://localhost:8787/player/play/video/9.7259274
 ```
 
 Test a browser redirect:
