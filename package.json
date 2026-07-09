@@ -1,0 +1,14 @@
+{
+  "name": "cbc-embedder",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Discord link preview proxy for CBC.ca articles",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "tail": "wrangler tail"
+  },
+  "devDependencies": {
+    "wrangler": "^4.0.0"
+  }
+}
